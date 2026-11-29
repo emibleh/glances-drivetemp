@@ -8,7 +8,7 @@
       - drivetemp
 
   drivetemp:
-    image: emibleh/glances-drivetemp:1.1
+    image: emibleh/glances-drivetemp:latest
     container_name: drivetemp
     restart: unless-stopped
     privileged: true
